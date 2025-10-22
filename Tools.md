@@ -10,7 +10,9 @@
 - [Amass](https://github.com/owasp-amass/amset discovery & enumeration  
 - [Nmap](https://nmap.org/) – Network scanningps://cli.shodan.io/ – Internet asset discovery  
 - https://owasp.org/www-project-zap/ – Web app vulnerability scanning  
-- [Nikto](https://cirt.net/Nikto2) – Web server  
+- [Nikto](https://cirt.net/Nikto2) – Web server 
+- [Wazuh](https://wazuh.com)
+ 
 
 </details>
 
