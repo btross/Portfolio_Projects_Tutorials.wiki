@@ -21,6 +21,6 @@ Capture Flags, Climb LeaderboardsSwigger Web Security Academyity
 - [Berkanitek CyberSecurity Reference Repo](https://github.com/berkanitek/Cyber//docs.tenable.com/asm-userSMS Confluence](https://confluence.example.com/asmls & Blogs
 - [Boho’s Tech Blog (Free Tools List)](https://bohos.tech/blog/free-tools)
 
-le-knight.com
+-purple-knight.com
 - https://www.cisecurity.org/cis-benchmarks
 - [Wazuh](https://wazuh.com://www.pfsense.org
