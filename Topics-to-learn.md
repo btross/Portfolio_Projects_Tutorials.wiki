@@ -1,5 +1,5 @@
 Misc. list of topics/ tools to research:
--Elastic Security
+-Elastic Security <br>
 -navigating and using Git / Github / Gitlab
 -VCS
 -change management
