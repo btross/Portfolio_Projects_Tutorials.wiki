@@ -11,7 +11,7 @@ Capture Flags, Climb LeaderboardsSwigger Web Security Academyity
 
 ### 🛡 Cybersecurity Frameworks & References
 - [MITRE](https://attack.mitre.org/)
-- [OWps://owasp.org/
+- [Owasp](https://owasp.org/
 - [Lockheed Martin Cyber Kill Chain](https://www.lockheed/cyber-kill-chain.html)
 - [Elastic Security Labs/security-labs
 
