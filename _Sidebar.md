@@ -1,4 +1,4 @@
-# 📚 Wiki Navigation
+#  Wiki Nav
 - [Career Roadmap](https://github.com/btross/Portfolio_Projects_Tutorials/wiki/Career-Roadmap)
 - [Cloud-Labs](https://github.com/btross/Portfolio_Projects_Tutorials/wiki/Cloud-Labs)
 - [Security Labs](https://github.com/btross/Portfolio_Projects_Tutorials/wiki/Security-Labs)
