@@ -1,2 +1,14 @@
-Misc list of topics/ tools to research:
+Misc. list of topics/ tools to research:
 -Elastic Security
+-navigating and using Git / Github / Gitlab
+-VCS
+-change management
+-security by obscurity
+-defense in depth
+-layers of security
+-TOML v YAML v XML
+-kibana
+-ELK stack
+-APIs and software integration
+-webhooks
+-CI/CD pipelines
