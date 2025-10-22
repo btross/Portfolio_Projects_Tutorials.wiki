@@ -24,3 +24,7 @@ Capture Flags, Climb LeaderboardsSwigger Web Security Academyity
 -purple-knight.com
 - https://www.cisecurity.org/cis-benchmarks
 - [Wazuh](https://wazuh.com://www.pfsense.org
+
+
+
+-https://techblog.bozho.net/list-of-open-source-security-tools/
