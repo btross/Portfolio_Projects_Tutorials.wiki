@@ -1,56 +1,69 @@
-# 📚 Additional Topics & Tools to Learn
+# 📚 Topics & Tools to Learn
 
 ---
 
 <details>
-<summary>🖥 Virtualization & Containerization</summary>
+<summary>🖥 Core IT & Cyber Skills</summary>
 
-- https://www.virtualbox.org/ – Free hypervisor for VMs  
-- [VMware Workstation Player](https://www.vmware.com/products/workstation-player.html) – Desktop virtualization.proxmox.com/en/proxmox-ve)grade virtualization platform  
-- [Docker](https://docs.docker.comted/ – Containerization basics  
-- [Kubernetes](https://kubernetes.io/docs Orchestration for containers  
-- https://k3s.io/ – Lightweight Kubernetes for homelabs  
+- https://ryanstutorials.net/bash-scripting-tutorial/  
+- [PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/)  
+tuff.com/  
+- https://learntocloud.guide/  
+- https://aws.amazon.com/security/  
+- https://learn.microsoft.com/en-us/azure/security/  
+- https://www.elastic.co/guide/index.html  
+- https://portswigger.net/web-security  
+- https://nmap.org/book/man-briefoptions.html  
+- https://www.tenable.com/products/nessus/nessus-essentials  
+- https://grafana.com/docs/  
+- https://www.lucidchart.com/pages/  
 
 </details>
 
 ---
 
 <details>
-<summary>🔐 Identity & Access Management (IAM)</summary>
+<summary>⚙️ DevSecOps & Automation</summary>
 
-- [Active Directory Basics](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-starttory-domain-services-overview  
-- [Azure AD](https://learn.microsoft.com/en-us/azure/active-directoryls/  
-- https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html  
-- [Okta Developerer.okta.com/docs/  
+- [GitHub Actions](https://docs.github.comttps://docs.gitlab.com/ee/ci/  
+- [Terraform](https://developer.hashicorprm/tutorials  
+- [Ansible](https://docs.ansible.com/)  
+https://er.com/get-started/  
+- https://kubernetes.io/docs/tutorials/  
+- https://aquasecurity.github.io/trivy/  
+- https://snyk.io/docs/  
 
 </details>
 
 ---
 
 <details>
-<summary>📦 Infrastructure as Code (IaC)</summary>
+<summary>🔐 Cloud Security & CSPM</summary>
 
-- https://developer.hashicorp.com/terraform/tutorials – Automate cloud provisioning  
-- [Ansible](https://le.com/ – Configuration management  
-- [Pulumi](https://www.pulumi.com/docs/) – IaC with programming languagesils>
+- https://github.com/prowler-cloud/prowler  
+- https://github.com/nccgroup/ScoutSuite  
+- https://aws.amazon.com/education/awseducate/  
+- [Azure Security Best Practices](https://learn.microsoftentals/  
+
+</details>
 
 ---
 
 <details>
 <summary>📊 SIEM & Log Management</summary>
 
-- [Elastic Stack](https://www.elastic.co/guide/index.html) – Elasticsearch, Logstash, Kibana  
-tation.wazuh.com/current/index.html – Open-source SIEM  
-- https://go2docs.graylog.org/ – Log management platform  
-- [Security Onion](https://securityonionsolutions.com/software/) – NSM & threat hunting  
+- https://www.elastic.co/security-labs  
+- https://documentation.wazuh.com/current/index.html  
+- https://go2docs.graylog.org/  
+- [Security Onion](https://securityonionsolutions.com/software/)  
 
 details>
 <summary>🛡 Threat Detection & Incident Response</summary>
 
-- https://attack.mitre.org/ – Adversary tactics & techniques  
-- https://thehive-project.org/ – Incident response platform  
-- https://www.cortexintel.com/ – Threat analysis automation  
-- [CyberChef](https://gchq.github.io/CyberChef/) – Dataransformation  
+- https://attack.mitre.org/  
+- https://thehive-project.org/  
+- https://www.cortexintel.com/  
+- https://gchq.github.io/CyberChef/  
 
 </details>
 
@@ -59,30 +72,19 @@ details>
 <details>
 <summary>🧠 Threat Intelligence & Recon</summary>
 
-- https://www.misp-project.org/ – Threat intelligence sharing  
-- [SpiderFoot](https://www.spiderfoot.net/) – OSINT automationww.opencti.io/ – Cyber threat intelligence platform  
+- https://www.misp-project.org/  
+- https://www.spiderfoot.net/  
+- [OpenCTI](https://www.opencti.io/)  
 
-</details>
-
----
-
-<details>
-<summary>💻 DevSecOps & Automation</summary>
-
-- [GitHub Actions](https://docs.github.com/en/actions) – CI/CD automation](https://docs.gitlab.com/ee/automation  
-- [Trps://aquasecurity.github.io/trivy/ – Container vulnerability scanning  
-- https://snyk.io/docs/ – Dependency security scanning  
-
-</details>
 
 ---
 
 <details>
 <summary>🖥 Endpoint Security & Hardening</summary>
 
-- https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon – Windows event monitoring  
-- [Velociraptor](https://docs.velocirdpoint forensics  
-- https://www.clamav.net/ – Open-source antivirus  
+- https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon  
+- https://docs.velociraptor.app/  
+- https://www.clamav.net/  
 
 </details>
 
@@ -91,33 +93,34 @@ details>
 <details>
 <summary>🌐 Networking & Protocol Analysis</summary>
 
-- [Wireshark](https://www.wireshark Packet analysis  
-- https://suricata.io/documentation/ – IDS/IPS engine  
-- [ttps://docs.zeek.org/en/current/ – Network security monitoring  
+- [Wiresharkw.wireshark.org/docs/  
+- https://suricata.io/documentation/  
+- https://docs.zeek.org/en/current/  
 
 </details>
 
 ---
 
 <details>
-<summary>📧 Email Security & Anti-Spam</summary>
+<summary>📧 Email Security</summary>
 
 - https://www.mailscanner.info/  
-- https://spamassassin.apache.org/  
-- [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmtails>
+- [SpamAssassin](https://ache.org/  
+- [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmoxils>
 
 ---
 
 <details>
-<summary>📚 Recommended Learning Resources</summary>
+<summary>📚 Recommended Learning Platforms</summary>
 
-- https://my.ine.com/ – Cybersecurity training  
-- https://gentex.udemy.com/organization/home/ – Courses  
-- [Learn to Cloud](https://learntocloudundamentals  
-- [AWS Educate](https://aws.amazon.com/education/awseducate/) – Free AWS trainingw.boot.dev/ – Backend & Python  
-- [OffSec Gaw.offsec.com/events/the-gauntlet/ – Capture the Flag  
-- https://portswigger.net/web-security – Web app security  
-- https://www.elastic.co/security-labs – Threat research  
-- [GitHub Hello World Guiden/get-started/start-your-journey/hello-world  
+- [INE](https://my.m/  
+- https://gentex.udemy.com/organization/home/  
+- https://learntocloud.guide/  
+- https://aws.amazon.com/education/awseducate/  
+- https://www.boot.dev/  
+- https://www.offsec.com/events/the-gauntlet/  
+- https://portswigger.net/web-security  
+- https://www.elastic.co/security-labs  
+- https://docs.github.com/en/get-started/start-your-journey/hello-world  
 
 </details>
