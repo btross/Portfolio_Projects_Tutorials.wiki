@@ -17,8 +17,8 @@ Capture Flags, Climb LeaderboardsSwigger Web Security Academyity
 - https://docs.github.com/en/get-started/start-your-journey/hello-world
 
 ### 🔍 GitHub Repos & ASM Resources
-- [SAM Cavada GitHub (Nessus Scan Repo)](https://github.com/samcavada/nessuslone/ai-siem
-- [Berkanitek CyberSecurity Reference Repo](https://github.com/berkanitek/Cyber//docs.tenable.com/asm-userSMS Confluence](https://confluence.example.com/asmls & Blogs
+- [SAM Cavada GitHub (Nessus Scan Repo)](https://github.com/samcavada/nessuslone/ai-siem)
+- [Berkanitek CyberSecurity Reference Repo](https://github.com/berkanitek/Cyber//docs.tenable.com/asm-userSMS Confluence](https://confluence.example.com/asmls & Blogs)
 - [Boho’s Tech Blog (Free Tools List)](https://bohos.tech/blog/free-tools)
 
 
