@@ -20,7 +20,7 @@
 - https://docs.github.com/en/get-started/start-your-journey/hello-world
 
 ### 🔍 Tools and Misc Resources
-- [Boho’s Tech Blog (Free Tools List)](https://bohos.tech/blog/free-tools)
+- [Boho’s Tech Blog (Free Tools List)](https://bohzos.tech/blog/free-tools)
 - [CIS_Benchmarks](https://www.cisecurity.org/cis-benchmarks)
 
 
