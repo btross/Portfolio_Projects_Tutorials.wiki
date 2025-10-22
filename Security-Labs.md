@@ -1,201 +1,136 @@
-<img width="622" height="855" alt="image" src="https://github.com/user-attachments/assets/491776d0-6198-4b2a-8f13-30ba6bf91608" />
-<br>
+# 🏗 Security Homelab Projects & Tools
 
-<img width="411" height="1103" alt="image" src="https://github.com/user-attachments/assets/ef164ce5-97af-42a3-a306-956be5a722b8" />
-<br>
+---
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
-xmlns="http://www.w3.org/TR/REC-html40">
+## 🔍 Free & Open-Source Alternatives
+<details>
+<summary>🛡 Tenable VM / ASM / WAS Alternatives</summary>
 
-<head>
+| Tenable Feature | Free/Open-Source Alternative | Purpose |
+|-----------------|------------------------------|---------|
+| Vulnerability Management (VM) | OpenVAS / Greenbone | Network vulnerability scanning |
+| Attack Surface Management (ASM) | Amass + Nmap + Shodan CLI | Asset discovery, enumeration |
+| Web App Scanning (WAS) | OWASP ZAP / Nikto | Web application vulnerability scanning |
 
-<meta name=ProgId content=OneNote.File>
-<meta name=Generator content="Microsoft OneNote 15">
-</head>
+</details>
 
-<body lang=en-US style='font-family:Calibri;font-size:11.0pt'>
-<!--StartFragment-->
+<details>
+<summary>🔐 Security Monitoring / IDS / IPS</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>Here’s a curated
-list of <span style='font-weight:bold'>free and open-source tools</span> you
-can use to build a homelab that closely simulates the technologies you're
-working with in your new role. This setup will help you practice vulnerability
-management, attack surface monitoring, endpoint protection, cloud security
-posture management, and log analysis across a <span style='font-weight:bold'>multi-OS
-environment</span>.</p>
+- Suricata  
+- Snort  
+- OSSEC  
+- OSSIM  
+- Elastic SIEM  
+- Mozdef  
+- Sagan  
+- Arkime  
+- BloodHound  
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+</details>
 
-<p style='margin:0in;font-size:18.0pt'><span style='font-weight:bold;
-font-family:"Segoe UI Emoji"'>&#128737;️</span><span style='font-weight:bold;
-font-family:Calibri'> Tenable VM / ASM / WAS Alternatives</span></p>
+<details>
+<summary>🧠 Threat Intelligence</summary>
 
-<div style='direction:ltr'>
+- MISP  
+- SpiderFoot  
+- OpenCTI  
+- OpenDXL  
 
+</details>
 
-Tenable Feature | Free/Open-Source Alternative | Purpose
--- | -- | --
-Vulnerability Management (VM) | OpenVAS / Greenbone | Network   vulnerability scanning
-Attack Surface Management (ASM) | Amass + Nmap + Shodan CLI | Asset discovery,   enumeration
-Web App Scanning (WAS) | OWASP ZAP / Nikto | Web application   vulnerability scanning
+<details>
+<summary>🚨 Incident Response</summary>
 
+- StackStorm  
+- CimSweep  
+- GRR  
+- Shuffle  
+- Osquery  
+- Kansa  
 
+</details>
 
-</div>
+<details>
+<summary>🛠 Vulnerability Assessment</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:18.0pt'>&nbsp;</p>
+- OWASP ZAP  
+- W3af  
+- Loki  
+- CVE Search  
 
-<p style='margin:0in;font-family:Calibri;font-size:18.0pt'><span
-style='font-weight:bold'>*******</span></p>
+</details>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Security monitoring / intrusion prevention/<span
-style='mso-spacerun:yes'>  </span>detection</span></p>
+<details>
+<summary>🧱 Firewall</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+- pfSense  
+- OPNSense  
+- Smoothwall  
 
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Suricata</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Snort</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>OSSEC</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>OSSIM</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Elastic SIEM</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Mozdef</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Sagan</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Arkime</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Bloodhound</span></li>
-</ul>
+</details>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+<details>
+<summary>🖥 Antivirus / Endpoint Detection</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Threat intelligence</span></p>
+- ClamAV  
+- ArmaditoAV  
+- YARA  
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+</details>
 
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>MISP</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>SpiderFoot</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>OpenCTI</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>OpenDXL</span></li>
-</ul>
+<details>
+<summary>📧 Email Security</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+- Hermes Secure Email Gateway  
+- MailScanner  
+- Proxmox  
+- SpamAssassin  
+- OrangeAssassin  
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Incident response</span></p>
+</details>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+---
 
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>StackStorm</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>CimSweep</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>GRR</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Shuffle</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Osquery</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Kansa</span></li>
-</ul>
+## 🧪 Security Projects for Your Homelab
+<details>
+<summary>1️⃣ Attack Surface Mapping & Asset Discovery</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+- Use Nmap, Amass, and Tenable ASM to scan your homelab network.  
+- Build dashboards in Elastic Stack for visualization.  
+- Automate scans with PowerShell/Bash scripts.  
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Vulnerability Assessment</span></p>
+</details>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+<details>
+<summary>2️⃣ Vulnerability Management Simulation</summary>
 
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>ZAProxy</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>W3af</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Loki</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>CVE Search</span></li>
-</ul>
+- Deploy Tenable VM on Windows/Linux endpoints.  
+- Create patching workflows using WSUS (Windows) and Ansible/Yum/APT (Linux).  
+- Script vulnerability reporting and ticket creation.  
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+</details>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Firewall</span></p>
+<details>
+<summary>3️⃣ Log Analysis & Threat Detection</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+- Forward logs from endpoints to Logstash.  
+- Use Kibana dashboards for login attempts, privilege escalation, etc.  
+- Write detection rules for brute force and lateral movement.  
 
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Pfsense</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>OPNSense</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Smoothwall</span></li>
-</ul>
+</details>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+<details>
+<summary>4️⃣ IAM & Privilege Escalation Lab</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Antivirus / Endpoint Detection</span></p>
+- Set up Active Directory with multiple user roles and GPOs.  
+- Simulate misconfigurations and detect them.  
+- Visualize privilege escalation paths with BloodHound.  
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
+</details>
 
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>ClamAV</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>ArmaditoAV</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>YARA</span></li>
-</ul>
+<details>
+<summary>5️⃣ Endpoint Security Testing</summary>
 
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
-
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'><span
-style='font-weight:bold'>Email Security</span></p>
-
-<p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
-
-<ul type=disc style='direction:ltr;unicode-bidi:embed;margin-top:0in;
- margin-bottom:0in'>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Hermes
-     Securre Email Gateway</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>MailScanner</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>Proxmox</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>SpamAssassin</span></li>
- <li style='margin-top:0;margin-bottom:0;vertical-align:middle'><span
-     style='font-weight:bold;font-family:Calibri;font-size:11.0pt'>OrangeAssassin</span></li>
-</ul>
-
-<!--EndFragment-->
-</body>
-
-</html>
-
+- Install SentinelOne or similar EDR trial.  
+- Simulate malware or suspicious behavior.
