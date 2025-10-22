@@ -1,8 +1,8 @@
-Misc. list of topics/ tools to research:
+Misc. list of topics/ tools to research: <br>
 -Elastic Security <br>
--navigating and using Git / Github / Gitlab
--VCS
--change management
+-navigating and using Git / Github / Gitlab <br>
+-VCS <br>
+-change management <br>
 -security by obscurity
 -defense in depth
 -layers of security
