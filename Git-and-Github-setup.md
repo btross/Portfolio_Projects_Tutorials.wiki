@@ -1,17 +1,40 @@
-# 🧰 DevSecOps Setup Guide (Cloud-First Focus)
+## 🔧 GitHub & GitLab Setup
 
 <details>
-<summary>🧩 Part 1: Git & GitHub Setup</summary>
+<summary>⚙️ Version Control & Repo Management</summary>
 
-### 🔹 Step 1: Install Git
-On your Windows/Linux homelab systems:
+- [ ] **Git Basics**
+  - Initialize repo, branching, merging
+  - Commit best practices
+- [ ] **GitHub/GitLab Workflows**
+  - Pull requests, code reviews
+  - Branch protection rules
+- [ ] **Secrets Management**
+  - Use `.env` files and Git ignore
+  - Integrate with Vault or cloud secrets
 
-```shell
-# Debian/Ubuntu
-sudo apt install git
+</details>
 
-# Fedora/RHEL
-sudo dnf install git
+<details>
+<summary>🔍 Security & Automation</summary>
 
-# Windows
-winget install --id Git.Git -e --source winget
+- [ ] **GitHub Actions**
+  - Security scans: Trivy, Prowler, Snyk
+  - CI/CD pipelines for homelab projects
+- [ ] **GitLab CI/CD**
+  - Self-hosted runners for automation
+  - Static analysis and security scanning
+- [ ] **Infrastructure as Code**
+  - Version control for Terraform and Ansible configs
+  - YAML / JSON / TOML best practices
+
+</details>
+
+<details>
+<summary>📦 Container & Deployment Integration</summary>
+
+- [ ] Docker image builds via GitHub Actions
+- [ ] Kubernetes manifests stored in Git repos
+- [ ] Automated deployments to homelab clusters
+
+</details>
