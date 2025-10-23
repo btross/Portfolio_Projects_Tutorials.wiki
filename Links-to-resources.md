@@ -24,6 +24,7 @@
 - [Bozho’s Tech Blog (Free Tools List)](https://techblog.bozho.net/list-of-open-source-security-tools/)
 - [CIS_Benchmarks](https://www.cisecurity.org/cis-benchmarks)
 - [Berkanktk repo](https://github.com/Berkanktk/CyberSecurity?tab=readme-ov-file#autopsy)
+- [Tenable cloud lab](https://github.com/tenable/cloud-security-training/tree/main/lab-aws-vpcep-ec2-creds-restriction)
 
 
 
