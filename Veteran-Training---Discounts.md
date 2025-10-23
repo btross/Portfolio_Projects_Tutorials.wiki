@@ -1,1 +1,3 @@
-tt
+- [AWS Educate](https://www.sempersave.com/military-discounts/amazon-aws-educate)
+- [LinkedIn](https://www.sempersave.com/military-discounts/linkedin-premium)
+- [Elastic](https://www.sempersave.com/military-discounts/elastic)
