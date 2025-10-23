@@ -13,7 +13,7 @@
 ### 🛡 Cybersecurity Frameworks & References
 - [MITRE](https://attack.mitre.org/)
 - [Owasp](https://owasp.org/)
-- [Lockheed Martin Cyber Kill Chain](https://www.lockheed/cyber-kill-chain.html)
+- [Lockheed Martin Cyber Kill Chain](https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html)
 
 
 ### 🖥 Git & Version Control
