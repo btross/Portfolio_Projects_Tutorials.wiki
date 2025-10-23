@@ -8,6 +8,7 @@
 - [PortSwigger Academy](https://portswigger.net/web-security)
 - [Offsec Gauntlet](https://www.offsec.com/events/the-gauntlet/)
 - [Elastic Security Labs](https://www.elastic.co/security-labs)
+- [Boot.dev](https://www.boot.dev/)
 
 
 ### 🛡 Cybersecurity Frameworks & References
