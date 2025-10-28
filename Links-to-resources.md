@@ -26,6 +26,7 @@
 - [Berkanktk repo](https://github.com/Berkanktk/CyberSecurity?tab=readme-ov-file#autopsy)
 - [Tenable cloud lab](https://github.com/tenable/cloud-security-training/tree/main/lab-aws-vpcep-ec2-creds-restriction)
 - [Tenable Nessus for Education](https://www.tenable.com/tenable-for-education/nessus-essentials?edu=true)
+- [more projects](https://ransomwatch.telemetry.ltd/#/sidecar-projects)
 
 
 
