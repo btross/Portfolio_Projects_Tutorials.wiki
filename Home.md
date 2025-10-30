@@ -1,5 +1,7 @@
 Welcome to the Portfolio_Projects_Tutorials wiki!
 
+Finish Security and Network Security Labs then add additional tools as needed.
+
 Go back through and organize each lab individually/ links to topics to learn / what I learned documentation (write up?) and run all of the labs through chat gpt to update to a check box format and easier able to copy and paste any commands
 
 LAB IDEA:
