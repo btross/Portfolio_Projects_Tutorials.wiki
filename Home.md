@@ -58,3 +58,47 @@ YouTube channels like NetworkChuck, John Hammond, and IppSec for security script
 
 I can walk you through any script, error, or concept.
 You can also use GitHub Discussions, Reddit (r/netsec, r/learnpython), or Discord communities.
+
+Use Cases for Prometheus + Grafana in Your Homelab
+1. System & Service Monitoring
+
+Prometheus can scrape metrics from your Linux and Windows machines (via exporters like node_exporter or windows_exporter).
+Grafana visualizes these metrics in dashboards — CPU, memory, disk usage, network traffic, etc.
+Great for learning how enterprise monitoring works and simulating production-like observability.
+
+2. Security Monitoring
+
+Track login attempts, failed authentications, or unusual activity by parsing logs and exporting metrics.
+Combine with tools like Elastic Stack or Wazuh for log aggregation and alerting.
+
+3. Docker & Kubernetes Metrics
+
+If you're running containers or experimenting with Kubernetes, Prometheus can monitor container health, resource usage, and service uptime.
+Grafana dashboards can show pod status, cluster health, and more.
+
+4. IoT or Automation Projects
+
+Prometheus can collect metrics from smart devices or automation scripts (e.g., temperature sensors, uptime of Raspberry Pi nodes).
+Grafana can visualize trends over time — useful for home automation or energy monitoring.
+
+5. Learning Alerting & Incident Response
+
+Set up Prometheus Alertmanager to simulate alerting workflows.
+Practice creating alerts based on thresholds (e.g., CPU > 90% for 5 minutes) and integrate with email, Slack, or webhook endpoints.
+
+6. Simulating Enterprise Observability
+
+Mimic how Tenable or SentinelOne might integrate with monitoring tools.
+Practice building dashboards that correlate system metrics with vulnerability scan results or endpoint activity.
+
+
+🧪 Example Setup Ideas
+
+Prometheus + Node Exporter on Linux VMs
+Prometheus + Windows Exporter on Windows endpoints
+Grafana Dashboards for:
+
+System health
+Network traffic
+Docker container stats
+Security events (via log parsing)
