@@ -9,6 +9,7 @@
 - [Offsec Gauntlet](https://www.offsec.com/events/the-gauntlet/)
 - [Elastic Security Labs](https://www.elastic.co/security-labs)
 - [Boot.dev](https://www.boot.dev/)
+- [Fortinet](https://www.fortinet.com/training/veterans-program)
 
 
 ### 🛡 Cybersecurity Frameworks & References
