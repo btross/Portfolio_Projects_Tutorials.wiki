@@ -10,6 +10,7 @@
 - [Elastic Security Labs](https://www.elastic.co/security-labs)
 - [Boot.dev](https://www.boot.dev/)
 - [Fortinet](https://www.fortinet.com/training/veterans-program)
+- [Kubernetes Resume Challenge] (https://cloudresumechallenge.dev/docs/extensions/kubernetes-challenge/)
 
 
 ### 🛡 Cybersecurity Frameworks & References
